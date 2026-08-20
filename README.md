@@ -49,7 +49,3 @@ npm run dev
 ```
 *(App runs on http://localhost:5173)*
 
-## PDF Report Screenshots Required
-1. **React Application**: Screenshot of the app running at `http://localhost:5173/doctors`.
-2. **REST API**: Screenshot of Postman/Thunder Client hitting `GET http://localhost:5000/api/v1/doctors`.
-3. **MongoDB**: Screenshot of MongoDB Compass showing the `medcare` database and collection schemas.
